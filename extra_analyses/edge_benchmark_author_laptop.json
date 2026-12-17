@@ -1,0 +1,35 @@
+{
+  "machine": {
+    "cpu": "Intel64 Family 6 Model 140 Stepping 1, GenuineIntel",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.3",
+    "numpy": "2.5.3",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "rows_processed": 104899,
+  "batch_us_per_row": {
+    "features": 3.651335092273881,
+    "autoencoder": 0.4327484974071868,
+    "replay_check": 0.4434837329091514,
+    "flat_run_check": 0.2993450841822637
+  },
+  "batch_us_per_row_total": 4.826912406772483,
+  "autoencoder_single_row_numpy_us": 25.891909992787987,
+  "autoencoder": {
+    "parameters": 373,
+    "multiply_adds_per_row": 336,
+    "features": 18
+  },
+  "memory_budget_per_sensor_bytes": {
+    "autoencoder_weights_float32": 1492,
+    "trailing_median_buffer_7d_float32": 8064,
+    "partner_buffer_7d_float32": 8064,
+    "replay_hash_history_30_days": 23040,
+    "replay_hash_history_3_years": 840960,
+    "flat_run_counters": 12,
+    "total_with_30_day_hash_history": 40672,
+    "total_with_3_year_hash_history": 858592
+  },
+  "sampling_interval_s": 900
+}

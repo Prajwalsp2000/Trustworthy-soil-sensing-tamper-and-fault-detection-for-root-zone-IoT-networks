@@ -1,0 +1,35 @@
+{
+  "machine": {
+    "cpu": "Intel(R) Xeon(R) Processor",
+    "platform": "Linux-6.18.44-fc-v1422-x86_64-with-glibc2.39",
+    "python": "3.12.3",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "rows_processed": 104899,
+  "batch_us_per_row": {
+    "features": 1.9693289831172498,
+    "autoencoder": 0.11056010817234048,
+    "replay_check": 0.18455337038502306,
+    "flat_run_check": 0.14733385446963437
+  },
+  "batch_us_per_row_total": 2.4117763161442474,
+  "autoencoder_single_row_numpy_us": 7.691324900000041,
+  "autoencoder": {
+    "parameters": 373,
+    "multiply_adds_per_row": 336,
+    "features": 18
+  },
+  "memory_budget_per_sensor_bytes": {
+    "autoencoder_weights_float32": 1492,
+    "trailing_median_buffer_7d_float32": 8064,
+    "partner_buffer_7d_float32": 8064,
+    "replay_hash_history_30_days": 23040,
+    "replay_hash_history_3_years": 840960,
+    "flat_run_counters": 12,
+    "total_with_30_day_hash_history": 40672,
+    "total_with_3_year_hash_history": 858592
+  },
+  "sampling_interval_s": 900
+}

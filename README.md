@@ -2,7 +2,9 @@
 
 Code and reference results for the book chapter *Trustworthy Soil Sensing: Lightweight Anomaly Detection for
 Tamper and Fault Detection in Root-Zone IoT Networks* (Prajwal S P, Goutham T R, Bhagyalaxmi S Banakar;
-Bentham Science, *Rhizosphere Intelligence for Agriculture 5.0*; add the chapter citation or DOI here once available).
+Bentham Science, *Rhizosphere Intelligence for Agriculture 5.0*).
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.24199451
 
 ## What this does
 1. Loads two open soil-sensor records (water content, soil temperature, electrical conductivity; 15-minute data).
@@ -46,6 +48,18 @@ Rebuild the chapter tables from the output: `python make_tables.py results` (wri
   rates, figures. Needs `soil_anomaly.py` in the same folder.
 - `make_tables.py` - turns the result CSVs into LaTeX tables.
 - `results_reference_run/` - output of the run behind the chapter (CSV files, run information, figures).
+
+## Additional analyses (added for the full chapter)
+Each script takes `--code <folder containing soil_trust_v2c.py and soil_anomaly.py>` (use `.` from the repository root)
+and `--curves results/operating_curves_v2.csv` from the main run. Reference outputs are stored next to each script.
+- `seasonal_analysis/seasonal_analysis.py` - false-alarm rate and recall by meteorological season.
+- `extra_analyses/extra_analyses.py` - training on either farm and testing on the other, 95% bootstrap intervals,
+  paired differences, detection latency by event type.
+- `extra_analyses/model_seed_variability.py` - retraining the learned models with five model seeds.
+- `extra_analyses/edge_benchmark.py` - computational cost per reading on an ordinary computer
+  (`edge_benchmark.json`: cloud virtual machine; `edge_benchmark_author_laptop.json`: Windows 11 laptop).
+  No gateway or single-board-computer hardware was tested.
+Example: `python extra_analyses/extra_analyses.py --met data/Metompkin... --cris data/Crisfield... --code . --curves results/operating_curves_v2.csv --out results_extra`
 
 ## Reproducibility
 Random seeds are fixed (derived from the sensor-unit name and the seed index). Independent runs on Windows 11
