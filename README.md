@@ -59,7 +59,7 @@ and `--curves results/operating_curves_v2.csv` from the main run. Reference outp
 - `extra_analyses/edge_benchmark.py` - computational cost per reading on an ordinary computer
   (`edge_benchmark.json`: cloud virtual machine; `edge_benchmark_author_laptop.json`: Windows 11 laptop).
   No gateway or single-board-computer hardware was tested.
-Example: `python extra_analyses/extra_analyses.py --met data/Metompkin... --cris data/Crisfield... --code . --curves results/operating_curves_v2.csv --out results_extra`
+Example: `python extra_analyses/extra_analyses.py --met MetompkinFarm_WC_ST_SC_220719-240723.csv and CrisfieldFarm_WC_ST_SC_210714-240711.csv  --cris data/Crisfield... --code . --curves results/operating_curves_v2.csv --out results_extra`
 
 ## Reproducibility
 Random seeds are fixed (derived from the sensor-unit name and the seed index). Independent runs on Windows 11
